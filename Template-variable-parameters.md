@@ -1,6 +1,6 @@
 Arguments for the `template_variables` parameter:
 
-Parameter | Default value | Description <img width="500"/>
+Parameter | Default value | Description <img width="800"/>
 ------------ | ------------- | ------------
 %dynamic_notice_class% | `isset( $args['woocommerce_section_id'] ) ? $args['woocommerce_section_id'] . '-notice' : ''` |  Dynamic notice class
 %pro_version_title% | `__( 'Awesome plugin Pro', 'wpf-promoting-notice' )` |  Pro version title
