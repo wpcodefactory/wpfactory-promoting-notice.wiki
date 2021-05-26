@@ -1,11 +1,6 @@
 Arguments for the `template_variables` parameter:
 
-| <span style="display:inline-block;width:290px">property</span> | B | 
-| ------------ | ------------- |
-| Coisa A | Coisa B |
-
-
-Parameter | Default value | Description
+Parameter | Default value | Description <img width="400"/>
 ------------ | ------------- | ------------
 %dynamic_notice_class% | `isset( $args['woocommerce_section_id'] ) ? $args['woocommerce_section_id'] . '-notice' : ''` |  Dynamic notice class
 %pro_version_title% | `__( 'Awesome plugin Pro', 'wpf-promoting-notice' )` |  Pro version title
