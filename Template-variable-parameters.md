@@ -2,7 +2,7 @@ Arguments for the `template_variables` parameter:
 
 Parameter | Default value | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Description&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ------------ | ------------- | ----------------
-%dynamic_notice_class% | `isset( $args['woocommerce_section_id'] ) ? $args['woocommerce_section_id'] . '-notice' : ''` |  Dynamic notice class
+%notice_class% | `'wpfactory-promoting-notice notice notice-info inline'` |  Notice class
 %pro_version_title% | `__( 'Awesome plugin Pro', 'wpf-promoting-notice' )` |  Pro version title
 %pro_version_url% | `'https://wpfactory.com/item/awesome-plugin/'` |  Pro version URL
 %plugin_icon_url% | `'https://pluginfactory-tastystakes.netdna-ssl.com/img/site/plugin_icon.png'` |  Plugin icon URL
